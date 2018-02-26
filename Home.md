@@ -1,8 +1,8 @@
- #Robust REST ful Web Service
- #Created by Mitesh Purohit
- #Git Hub https://github.com/MiteshPurohit
- #use sts tool reduce time for adding jar and etc.
- #before creating this project open ur tomcat server to check ur server started or not type (localhost) in your browser.
+#Robust REST ful Web Service
+#Created by Mitesh Purohit
+#Git Hub https://github.com/MiteshPurohit
+#use sts tool reduce time for adding jar and etc.
+#before creating this project open ur tomcat server to check ur server started or not type (localhost) in your browser.
 
 #sts steps :
 1)open Sts tool(spring tool suite)
